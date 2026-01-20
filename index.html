@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viky Ardiansyah | QA Engineer</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Gitgraph -->
+  <script src="https://cdn.jsdelivr.net/npm/@gitgraph/js"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-black text-white antialiased overflow-hidden">
+
+<!-- LANDING -->
+<section id="landing"
+  class="landing fixed inset-0 z-50 flex items-center justify-center bg-black px-6">
+  <div class="text-center max-w-xl">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      Hi! I'm Viky, a QA Engineer
+    </h1>
+    <p class="text-white/70 mb-8">
+      Proud of what you build? I ensure it's top-notch.
+    </p>
+    <button id="btn-intro" class="bg-emerald-400 text-black px-8 py-3 rounded-xl font-bold hover:scale-105 transition">
+      Let me introduce
+    </button>
+  </div>
+</section>
+
+<!-- HEADER -->
+<header id="header"
+  class="fixed top-0 w-full z-40 backdrop-blur bg-black/70 opacity-0 transition">
+
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+
+    <!-- Brand (opsional, bisa kosong) -->
+    <span class="text-accent font-bold text-sm">Welcome!</span>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex gap-6 text-sm font-semibold text-accent">
+      <a href="#hero">Home</a>
+      <a href="#offer">Offers</a>
+      <a href="#journey">Journey</a>
+      <a href="#tools">Tools</a>
+      <a href="#project">Project</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hamburger Button -->
+    <button id="menuBtn"
+      class="md:hidden text-accent text-2xl focus:outline-none">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+    class="hidden md:hidden bg-black/90 px-6 pb-6">
+    <nav class="flex flex-col gap-4 text-accent font-semibold">
+      <a href="#hero">Home</a>
+      <a href="#offer">Offers</a>
+      <a href="#journey">Journey</a>
+      <a href="#tools">Tools</a>
+      <a href="#project">Project</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content" class="opacity-0 transition pt-18">
+
+<!-- HERO -->
+<section id="hero" class="pt-20 pb-12 pl-15 bg-black">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+    <div class="text-center md:text-left">
+      <p class="text-white/70">Glad to see you here! I'm</p>
+      <h1 class="text-4xl md:text-5xl font-bold mt-2">Viky Ardiansyah</h1>
+      <p class="mt-4 text-accent tracking-wider font-semibold">
+        QUALITY ASSURANCE ENGINEER
+      </p>
+      <p class="mt-2 text-white/70 leading-relaxed">
+        "Think of me as the final checkpoint between ideas and impact. I dont just test, 
+        I anticipate. Every flow, click, and edge case begins with a question: 'What if..?' or 'We expect this?' Not out of distrust, 
+        but to uncover risks before users ever see them. Ensuring every release is reliable, seamless, and built to last"
+      </p>
+    </div>
+
+    <div class="flex justify-center">
+        <img 
+        src="assets/gandalf.gif"
+        class="w-full max-w-md mx-auto md:max-w-lg lg:max-w-xl"/>    
+    </div>
+  </div>
+</section>
+
+<section id="quotes" class="section-content text-center max-w-4xl mx-auto py-5 px-3">
+  <h4 class="text-sm italic font-light text-white/60">
+      "You cant trust luck. Quality is always the result of intelligent effort."
+  </h4>
+  <p class="mt-4 text-sm text-white/60">— <span class="font-bold">Sherlock Holmes 🔎 </span></p>
+</section>
+
+<!-- OFFER -->
+<section id="offer" class="py-20 px-4 text-center">
+  <h2 class="text-3xl font-bold mb-12">What I do to your product?</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+    <div class="bg-neutral-800 p-6 rounded-xl
+            hover:-translate-y-1 transition
+            group">
+      <i class="fas fa-eye text-accent text-3xl
+            transition-all duration-300
+            group-hover:-translate-y-2
+            group-hover:drop-shadow-[0_6px_6px_rgba(0,255,204,0.35)]"></i>
+      <h3 class="mt-4 font-semibold">Analyze</h3>
+      <p class="text-sm text-white/70 mt-2">Review proposed development, requirements, design, and identify potential risks or edge cases</p>
+    </div>
+
+    <div class="bg-neutral-800 p-6 rounded-xl
+            hover:-translate-y-1 transition
+            group">
+      <i class="fas fa-map-location-dot text-accent text-3xl
+            transition-all duration-300
+            group-hover:-translate-y-2
+            group-hover:drop-shadow-[0_6px_6px_rgba(0,255,204,0.35)]"></i>
+      <h3 class="mt-4 font-semibold">Plan</h3>
+      <p class="text-sm text-white/70 mt-2">Design test strategy, test scenarios, and detailed test cases based on requirements</p>
+    </div>
+
+    <div class="bg-neutral-800 p-6 rounded-xl
+            hover:-translate-y-1 transition
+            group">
+      <i class="fas fa-play text-accent text-3xl
+            transition-all duration-300
+            group-hover:-translate-y-2
+            group-hover:drop-shadow-[0_6px_6px_rgba(0,255,204,0.35)]"></i>
+      <h3 class="mt-4 font-semibold">Execute</h3>
+      <p class="text-sm text-white/70 mt-2">Execute cases [Manual or Automate] and perform exploratory testing to uncover defects</p>
+    </div>
+
+    <div class="bg-neutral-800 p-6 rounded-xl
+            hover:-translate-y-1 transition
+            group">
+      <i class="fas fa-list-check text-accent text-3xl
+            transition-all duration-300
+            group-hover:-translate-y-2
+            group-hover:drop-shadow-[0_6px_6px_rgba(0,255,204,0.35)]"></i>
+      <h3 class="mt-4 font-semibold">Verify</h3>
+      <p class="text-sm text-white/70 mt-2">Verify that implemented features meet acceptance criteria and business expectations</p>
+    </div>
+
+    <div class="bg-neutral-800 p-6 rounded-xl
+            hover:-translate-y-1 transition
+            group">
+      <i class="fas fa-file-pen text-accent text-3xl
+            transition-all duration-300
+            group-hover:-translate-y-2
+            group-hover:drop-shadow-[0_6px_6px_rgba(0,255,204,0.35)]"></i>
+      <h3 class="mt-4 font-semibold">Report</h3>
+      <p class="text-sm text-white/70 mt-2">Document, track, and communicate defects with clear steps, evidence, and impact analysis</p>
+    </div>
+
+    <div class="bg-neutral-800 p-6 rounded-xl
+            hover:-translate-y-1 transition
+            group">
+      <i class="fas fa-shield-halved text-accent text-3xl
+            transition-all duration-300
+            group-hover:-translate-y-2
+            group-hover:drop-shadow-[0_6px_6px_rgba(0,255,204,0.35)]"></i>
+      <h3 class="mt-4 font-semibold">Prevent</h3>
+      <p class="text-sm text-white/70 mt-2">Proactively identify quality risks and improvement areas to prevent recurring issues and improve reliability</p>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" class="py-10 bg-black overflow-hidden">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-8">My QA Journey</h2>
+  
+    <div class="journey-wrapper overflow-x-auto overflow-y-hidden cursor-grab active:cursor-grabbing">
+      <div id="gitGraph" class="min-w-[600px]"></div> 
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools" class="py-20 px-4 text-center">
+  <h2 class="text-3xl font-bold mb-12">Tools I Used To Work With</h2>
+  <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-4 max-w-4xl mx-auto">
+    <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-user-astronaut text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:0s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Postman</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fa fa-cube text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:0.6s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Burp Suite</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-play text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:1.2s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">TestRail</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-android text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:1.8s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">[Chucker] Android</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-apple text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:2.4s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">[Netfox] iOS</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-jira text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:3.0s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Jira</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-file text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:3.6s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Confluence</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-database text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:4.2s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">SQL/NoSQL</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-eye text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:4.8s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Browserstack</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-git-alt text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:5.4s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">GIT</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fa fa-bezier-curve text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:6.0s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">GIT Action</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-masks-theater text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:6.6s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Playwright</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-python text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:7.2s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Python</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-locust text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:7.8s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Locust</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-chrome text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:8.4s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">DevTools</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fab fa-kaggle text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:9.0s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Kafka</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-square-caret-down text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:9.6s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Vault</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-file-excel text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:10.2s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Spreadsheets</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-dungeon text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:10.8s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Redmine</span>
+      </div>
+      <div class="flex flex-col items-center hover:bg-white/10 p-3 rounded-lg transition group">
+        <i class="fas fa-k text-accent text-3xl animate-float group-hover:scale-110 transition-transform [animation-delay:11.64s]"></i>
+        <span class="text-xs mt-2 opacity-80 group-hover:opacity-100 transition">Kibana</span>
+      </div>
+  </div>
+</section>
+
+<!-- PROJECT -->
+
+<section id="project" class="py-10 px-4 text-center">
+  <h2 class="text-3xl font-bold mb-12">Projects Im Working On</h2>
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 max-w-5xl mx-auto justify-items-center">
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-address-card text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          KYC
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-file-signature text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          eSign
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-wallet text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          eWallet
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-hand-holding-dollar text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Disbursment
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-magnifying-glass-dollar text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Audit Trail
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-calendar-days text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Loan Restructure
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-chart-pie text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Portfolio
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-sack-dollar text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Repayment
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-tag text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Discount
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-user-tag text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          User Profiles
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-piggy-bank text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          RDL
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-building-columns text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Virtual Account
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-money-bill-transfer text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Payment Gateway
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-qrcode text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          QRIS
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-sliders text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Adjustment
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-comments text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          Comms & Notifications
+      </span>
+    </div>
+    <div class="group flex flex-col items-center p-3 transition-all duration-300 cursor-pointer w-full"> 
+      <i class="fa fa-boxes-stacked text-accent text-3xl transition-all duration-300 
+                group-hover:scale-125 
+                group-hover:drop-shadow-[0_0_10px_#00ffcc]">
+      </i>
+      <span class="text-[10px] md:text-xs mt-3 opacity-80 group-hover:opacity-100 transition-opacity text-center uppercase tracking-wider font-medium">
+          And So Much More..
+      </span>
+    </div>
+  
+    </div>
+</section>
+    
+
+<section id="project2" class="py-10 px-4 text-center">
+    <div class="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <a href="https://dashboard.vikyardnsyh.my.id" class="bg-neutral-800 p-6 rounded-xl hover:-translate-y-1 transition">
+        <i class="fas fa-chart-area text-4xl mb-2"></i>
+        <h3 class="font-semibold">Automation Dashboard</h3>
+        <p class="text-sm text-white/70 mt-2">Monitoring deployed automation script and get report</p>
+        <span class="text-xs mt-2 font-bold">View Detail &rarr;</span>
+      </a>
+  
+      <a href="https://app.vikyardnsyh.my.id" class="bg-neutral-800 p-6 rounded-xl hover:-translate-y-1 transition">
+        <i class="fa fa-staff-snake text-4xl mb-2"></i>
+        <h3 class="font-semibold">PDHI Banten II</h3>
+        <p class="text-sm text-white/70 mt-2">A web app management and registration system for both admins and users</p>
+        <p class="text-xs text-white/40 mt-2"> Dummy user : {guess1|admin}|{guess|user}</p>
+        <span class="text-xs mt-2 font-bold">View Detail &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-8">Don't be hesitated to ask me anything!</h2>
+  
+    <div class="flex justify-center gap-8 text-accent">
+      <a href="https://www.linkedin.com/in/viky-ardiansyah-1551211b2"
+         class="transition transform hover:rotate-12 hover:scale-110 duration-300">
+        <i class="fab fa-linkedin text-3xl"></i>
+      </a>
+
+      <a href="mailto:vikyardiansyah16@gmail.com"
+        onclick="window.open('https://mail.google.com/mail/?view=cm&to=vikyardiansyah16@gmail.com','_blank')" 
+        class="transition transform hover:-rotate-12 hover:scale-110 duration-300">
+        <i class="fas fa-envelope text-3xl"></i>
+      </a>
+  
+      <a href="https://wa.me/6283813247004"
+         class="transition transform hover:rotate-12 hover:scale-110 duration-300">
+        <i class="fab fa-whatsapp text-3xl"></i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- GitGraph LIB -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gitgraph.js/1.11.4/gitgraph.min.js"></script>
+
+<!-- Custom JS -->
+<script src="js/git-graph.js"></script>
+<script src="js/landing.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html> 

@@ -88,9 +88,9 @@ body {
     }
   }
 
-  /* Styling area scroll grafik */
+  /* Gitgraph Sections */
 .journey-wrapper {
-  /* Menghilangkan scrollbar di Chrome/Safari agar lebih estetik (opsional) */
+  /* Scroll journey */
   scrollbar-width: thin;
   scrollbar-color: #00ffcc transparent;
 }
@@ -105,14 +105,8 @@ body {
 }
 
 #gitGraph svg {
-  max-width: none !important; /* Mencegah SVG mengkerut */
+  max-width: none !important;
   height: auto !important;
 }
 
-.tool-icon-card i {
-  @apply transition-transform duration-300 ease-out;
-}
-.tool-icon-card:hover i {
-  @apply scale-125 text-white; /* Ganti warna saat hover jika mau */
-}
   
